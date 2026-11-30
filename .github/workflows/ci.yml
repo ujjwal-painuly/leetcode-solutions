@@ -29,7 +29,7 @@ jobs:
           const fs = require("node:fs");
           const assert = require("node:assert/strict");
           const folders = fs.readdirSync(".", { withFileTypes: true })
-            .filter((entry) => entry.isDirectory() && /^\\d{4}-/.test(entry.name));
+            .filter((entry) => entry.isDirectory() && /^\d{4}-/.test(entry.name));
           const javaFiles = folders.flatMap((folder) => {
             const dir = folder.name;
             return fs.readdirSync(dir).filter((file) => file.endsWith(".java"));
