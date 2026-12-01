@@ -1,40 +1,87 @@
 
 class Solution {
 
-    int lowerBound(int[] nums, long target, int low) {
+    long[] dpRight;
+    long[] dpLeft;
 
-        int high = nums.length;
+    int lowerBound(int[] nums, long target) {
 
-        while (low < high) {
+        int lo = 0;
+        int hi = nums.length;
 
-            int mid = low + (high - low) / 2;
+        while (lo < hi) {
+
+            int mid = lo + (hi - lo) / 2;
 
             if (nums[mid] >= target) {
-                high = mid;
+                hi = mid;
             } else {
-                low = mid + 1;
+                lo = mid + 1;
             }
         }
 
-        return low;
+        return lo;
     }
 
-    int upperBound(int[] nums, long target, int low) {
+    int upperBound(int[] nums, long target) {
 
-        int high = nums.length;
+        int lo = 0;
+        int hi = nums.length - 1;
+        int ans = nums.length;
 
-        while (low < high) {
+        while (lo <= hi) {
 
-            int mid = low + (high - low) / 2;
+            int mid = lo + (hi - lo) / 2;
 
             if (nums[mid] > target) {
-                high = mid;
+                ans = mid;
+                hi = mid - 1;
             } else {
-                low = mid + 1;
+                lo = mid + 1;
             }
         }
 
-        return low;
+        return ans;
+    }
+
+    // Right side normal DP
+    long solve(int[] nums, int[] cost, int gap, int i) {
+
+        if (i >= nums.length) {
+            return 0;
+        }
+
+        if (dpRight[i] != -1) {
+            return dpRight[i];
+        }
+
+        long skip = solve(nums, cost, gap, i + 1);
+
+        int j = lowerBound(nums, (long) nums[i] + gap);
+
+        long take = cost[i] + solve(nums, cost, gap, j);
+
+        return dpRight[i] = Math.max(take, skip);
+    }
+
+    // Left side normal DP
+    long left(int[] nums, int[] cost, int gap, int i) {
+
+        if (i <= 0) {
+            return 0;
+        }
+
+        if (dpLeft[i] != -1) {
+            return dpLeft[i];
+        }
+
+        long skip = left(nums, cost, gap, i - 1);
+
+        int p = upperBound(nums, (long) nums[i - 1] - gap);
+
+        long take = cost[i - 1] + left(nums, cost, gap, p);
+
+        return dpLeft[i] = Math.max(take, skip);
     }
 
     public long maxRevenue(int[] positions, int[] revenue,
@@ -42,57 +89,29 @@ class Solution {
 
         int n = positions.length;
 
-        long[] dpRight = new long[n + 1];
-        long[] dpLeft = new long[n + 1];
+        dpRight = new long[n + 1];
+        dpLeft = new long[n + 1];
 
-        // 1. Right DP: i se n-1 tak
-        for (int i = n - 1; i >= 0; i--) {
+        java.util.Arrays.fill(dpRight, -1);
+        java.util.Arrays.fill(dpLeft, -1);
 
-            int next = lowerBound(
-                positions, (long) positions[i] + gap, i + 1
-            );
+        // No digital billboard
+        long ans = solve(positions, revenue, gap, 0);
 
-            long take = revenue[i] + dpRight[next];
-
-            long skip = dpRight[i + 1];
-
-            dpRight[i] = Math.max(take, skip);
-        }
-
-        // 2. Left DP: first i cities
-        for (int i = 1; i <= n; i++) {
-
-            int previous = upperBound(
-                positions, (long) positions[i - 1] - gap, 0
-            );
-
-            long take = revenue[i - 1] + dpLeft[previous];
-
-            long skip = dpLeft[i - 1];
-
-            dpLeft[i] = Math.max(take, skip);
-        }
-
-        // 3. No digital billboard
-        long ans = dpRight[0];
-
-        // 4. Try each city as digital billboard
+        // Try every city as digital billboard
         for (int i = 0; i < n; i++) {
 
-            int leftEnd = upperBound(
-                positions,
-                (long) positions[i] - 2L * gap, 0
+            int a = upperBound(
+                positions, (long) positions[i] - 2L * gap
             );
 
-            int rightStart = lowerBound(
-                positions,
-                (long) positions[i] + 2L * gap,
-                i + 1
+            int b = lowerBound(
+                positions, (long) positions[i] + 2L * gap
             );
 
-            long leftRevenue = dpLeft[leftEnd];
+            long leftRevenue = left(positions, revenue, gap, a);
 
-            long rightRevenue = dpRight[rightStart];
+            long rightRevenue = solve(positions, revenue, gap, b);
 
             long digital = (long) revenue[i] * boost;
 
