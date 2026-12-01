@@ -1,97 +1,40 @@
 
 class Solution {
 
-    // Normal billboards ke liye right side DP
-    long[] dpRight;
+    int lowerBound(int[] nums, long target, int low) {
 
-    // Normal billboards ke liye left side DP
-    long[] dpLeft;
+        int high = nums.length;
 
-    // First index jahan nums[index] >= target
-    int lowerBound(int[] nums, long target) {
+        while (low < high) {
 
-        int lo = 0;
-        int hi = nums.length;
-
-        while (lo < hi) {
-
-            int mid = lo + (hi - lo) / 2;
+            int mid = low + (high - low) / 2;
 
             if (nums[mid] >= target) {
-                hi = mid;
+                high = mid;
             } else {
-                lo = mid + 1;
+                low = mid + 1;
             }
         }
 
-        return lo;
+        return low;
     }
 
-    // First index jahan nums[index] > target
-    int upperBound(int[] nums, long target) {
+    int upperBound(int[] nums, long target, int low) {
 
-        int lo = 0;
-        int hi = nums.length;
+        int high = nums.length;
 
-        while (lo < hi) {
+        while (low < high) {
 
-            int mid = lo + (hi - lo) / 2;
+            int mid = low + (high - low) / 2;
 
             if (nums[mid] > target) {
-                hi = mid;
+                high = mid;
             } else {
-                lo = mid + 1;
+                low = mid + 1;
             }
         }
 
-        return lo;
-    }
-
-    // Maximum normal revenue from index i onwards
-    long solve(int[] nums, int[] cost, int gap,
-               int i) {
-
-        if (i >= nums.length) {
-            return 0;
-        }
-
-        if (dpRight[i] != -1) {
-            return dpRight[i];
-        }
-
-        // Option 1: Current city skip
-        long skip = solve(nums, cost, gap, i + 1);
-
-        // Option 2: Current city par normal billboard
-        int j = lowerBound(nums, (long) nums[i] + gap);
-
-        long take = cost[i] +
-                    solve(nums, cost, gap, j);
-
-        return dpRight[i] = Math.max(take, skip);
-    }
-
-    // Maximum normal revenue in first i cities
-    long left(int[] nums, int[] cost, int gap, int i) {
-
-        if (i <= 0) {
-            return 0;
-        }
-
-        if (dpLeft[i] != -1) {
-            return dpLeft[i];
-        }
-
-        // Last city skip
-        long skip = left(nums, cost, gap, i - 1);
-
-        // Last city select
-        int p = upperBound(nums, (long) nums[i - 1] - gap);
-
-        long take = cost[i - 1] +
-                    left(nums, cost, gap, p);
-
-        return dpLeft[i] = Math.max(take, skip);
+        return low;
     }
 
     public long maxRevenue(int[] positions, int[] revenue,
@@ -99,43 +42,61 @@ class Solution {
 
         int n = positions.length;
 
-        dpRight = new long[n + 1];
-        dpLeft = new long[n + 1];
+        long[] dpRight = new long[n + 1];
+        long[] dpLeft = new long[n + 1];
 
-        java.util.Arrays.fill(dpRight, -1);
-        java.util.Arrays.fill(dpLeft, -1);
+        // 1. Right DP: i se n-1 tak
+        for (int i = n - 1; i >= 0; i--) {
 
-        // Case 1: No digital billboard
-        long ans = solve(positions, revenue, gap, 0);
+            int next = lowerBound(
+                positions, (long) positions[i] + gap, i + 1
+            );
 
-        // Case 2: Try every city as digital billboard
+            long take = revenue[i] + dpRight[next];
+
+            long skip = dpRight[i + 1];
+
+            dpRight[i] = Math.max(take, skip);
+        }
+
+        // 2. Left DP: first i cities
+        for (int i = 1; i <= n; i++) {
+
+            int previous = upperBound(
+                positions, (long) positions[i - 1] - gap, 0
+            );
+
+            long take = revenue[i - 1] + dpLeft[previous];
+
+            long skip = dpLeft[i - 1];
+
+            dpLeft[i] = Math.max(take, skip);
+        }
+
+        // 3. No digital billboard
+        long ans = dpRight[0];
+
+        // 4. Try each city as digital billboard
         for (int i = 0; i < n; i++) {
 
-            // Valid normal billboards on left
-            int a = upperBound(
+            int leftEnd = upperBound(
                 positions,
-                (long) positions[i] - 2L * gap
+                (long) positions[i] - 2L * gap, 0
             );
 
-            // Valid normal billboards on right
-            int b = lowerBound(
+            int rightStart = lowerBound(
                 positions,
-                (long) positions[i] + 2L * gap
+                (long) positions[i] + 2L * gap,
+                i + 1
             );
 
-            long leftRevenue = left(
-                positions, revenue, gap, a
-            );
+            long leftRevenue = dpLeft[leftEnd];
 
-            long rightRevenue = solve(
-                positions, revenue, gap, b
-            );
+            long rightRevenue = dpRight[rightStart];
 
-            long digitalRevenue = (long) revenue[i] * boost;
+            long digital = (long) revenue[i] * boost;
 
-            long total = leftRevenue +
-                         digitalRevenue +
-                         rightRevenue;
+            long total = leftRevenue + digital + rightRevenue;
 
             ans = Math.max(ans, total);
         }
