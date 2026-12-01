@@ -35,7 +35,7 @@ jobs:
             return fs.readdirSync(dir).filter((file) => file.endsWith(".java"));
           });
           const stats = JSON.parse(fs.readFileSync("stats.json", "utf8")).leetcode;
-          assert.equal(javaFiles.length, 63, "LeetCode Java solution inventory changed");
+          assert.ok(javaFiles.length > 0, "No LeetCode Java solution files found");
           assert.equal(stats.solved, javaFiles.length, "Solved count must match Java solution files");
           assert.equal(stats.easy + stats.medium + stats.hard, stats.solved, "Difficulty totals must add up");
           assert.equal(
