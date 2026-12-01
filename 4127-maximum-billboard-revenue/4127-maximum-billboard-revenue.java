@@ -65,9 +65,9 @@ class Solution {
     }
 
     // Left side normal DP
-    long left(int[] nums, int[] cost, int gap, int i) {
+   long left(int[] nums, int[] cost, int gap, int i) {
 
-        if (i <= 0) {
+        if (i < 0) {
             return 0;
         }
 
@@ -77,9 +77,9 @@ class Solution {
 
         long skip = left(nums, cost, gap, i - 1);
 
-        int p = upperBound(nums, (long) nums[i - 1] - gap);
+        int p = upperBound(nums, (long) nums[i] - gap);
 
-        long take = cost[i - 1] + left(nums, cost, gap, p);
+        long take = cost[i] + left(nums, cost, gap, p - 1);
 
         return dpLeft[i] = Math.max(take, skip);
     }
@@ -109,7 +109,7 @@ class Solution {
                 positions, (long) positions[i] + 2L * gap
             );
 
-            long leftRevenue = left(positions, revenue, gap, a);
+            long leftRevenue = left(positions, revenue, gap, a-1);
 
             long rightRevenue = solve(positions, revenue, gap, b);
 
