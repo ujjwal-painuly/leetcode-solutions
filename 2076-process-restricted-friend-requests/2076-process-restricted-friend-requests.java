@@ -1,12 +1,4 @@
 class Solution {
-    public class Edge{
-        int src;
-        int dest;
-        Edge(int src,int dest){
-            this.src=src;
-            this.dest=dest;
-        }
-    }
     int find(int[] p,int u){
         if(p[u]!=u){
          p[u]= find(p,p[u]);
@@ -19,24 +11,11 @@ class Solution {
      
      }
     public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
-        ArrayList<Edge> graph[]=new ArrayList[n];
-        boolean[] ans=new boolean[requests.length];
-        for(int i=0;i<n;i++){
-            graph[i]=new ArrayList<>();
-        }
-        int[] p=new int[n];
+     int[] p=new int[n];
         for(int i=0;i<n;i++){
             p[i]=i;
         }
-        for(int i=0;i<restrictions.length;i++){
-            int u=restrictions[i][0];
-            int v=restrictions[i][1];
-            graph[u].add(new Edge(u,v));
-            graph[v].add(new Edge(v,u));
-          
-
-        }
-    boolean[] visit=new boolean[requests.length];
+        boolean[] ans=new boolean[requests.length];
         for(int i=0;i<requests.length;i++){
             int u=requests[i][0];
             int v=requests[i][1];
