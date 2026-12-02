@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0078-subsets) |
 | [0239-sliding-window-maximum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0239-sliding-window-maximum) |
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -278,6 +279,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
 
 ---
