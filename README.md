@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Simulation
 |  |
 | ------- |
@@ -273,6 +274,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
 
 ---
