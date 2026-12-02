@@ -32,7 +32,7 @@ class Solution {
         }
       
         boolean[] visit=new boolean[n];
-      StringBuilder ans=new StringBuilder();
+    
       char[] arr=s.toCharArray();
        char[] res=new char[n];
         for(int i=0;i<n;i++){
