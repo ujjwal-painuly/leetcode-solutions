@@ -31,6 +31,7 @@ class Solution {
 
                  if(px==pu  &&  py==pv  ||  px==pv  &&  py==pu){
                     flag=true;
+                    break;
                  }
                   
                 
