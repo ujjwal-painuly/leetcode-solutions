@@ -1,77 +1,66 @@
-import java.util.*;
-
 class Solution {
-
-    int[][][] dp;
-
-    int solve(int[][] nums, int b, int i, int[] cop, boolean bought) {
-
-        if (b == 0 || i == nums.length) {
+    int solve(int[][] nums,int b,int i,int[] cop,boolean[] visit,int[][][] dp,boolean flag){
+         if(b==0){
             return 0;
-        }
+         }
+         if(i==nums.length){
+            return 0;
+         }
+         int state;
+         if(flag==true){
+            state=1;
 
-     int state;
-
-if (bought == true) {
-    state = 1;
-} else {
-    state = 0;
-}
-
-        if (dp[i][state][b] != -1) {
-            return dp[i][state][b];
-        }
-
-        int take = 0;
-
-        // Take
-        if (nums[i][1] <= b) {
-
-            if (!bought) {
-
-                take = cop[i] + 1 + solve(
-                    nums, b - nums[i][1], i, cop, true
-                );
-
-            } else {
-
-                take = 1 + solve(
-                    nums, b - nums[i][1], i, cop, true
-                );
+         }else{
+            state=0;
+         }
+         if(dp[i][b][state]!=-1){
+            return dp[i][b][state];
+         }
+    
+      
+           int take=0;
+           int skip=0;
+         
+           if(nums[i][1]<=b){
+            if(!visit[i]){
+                visit[i]=true;
+            take=cop[i]+1+solve(nums,b-nums[i][1],i,cop,visit,dp,true);
+               visit[i]=false;
             }
-        }
+           
+              else{
+                   take=1+solve(nums,b-nums[i][1],i,cop,visit,dp,true); 
+            }
+            
+           }
 
-        // Skip
-        int skip = solve(nums, b, i + 1, cop, false);
+           
+         
+            skip=solve(nums,b,i+1,cop,visit,dp,false);  
 
-        return dp[i][state][b] = Math.max(take, skip);
+           return dp[i][b][state]= Math.max(take,skip); 
+        
+     
     }
-
     public int maximumSaleItems(int[][] items, int budget) {
-
-        int n = items.length;
-
-        int[] cop = new int[n];
-
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-
-                if (i != j &&
-                    items[j][0] % items[i][0] == 0) {
-
-                    cop[i]++;
+        int n=items.length;
+        int[] cop=new int[n];
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                if(i!=j){
+                    if(items[j][0]%items[i][0]==0){
+                     cop[i]++;
+                    }
                 }
             }
         }
-
-        dp = new int[n][2][budget + 1];
-
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < 2; j++) {
-                Arrays.fill(dp[i][j], -1);
-            }
+        boolean[] visit=new boolean[n];
+        int[][][] dp=new int[n+1][budget+1][2];
+       for(int i=0;i<=n;i++){
+        for(int j=0;j<budget+1;j++){
+        Arrays.fill(dp[i][j],-1);
         }
-
-        return solve(items, budget, 0, cop, false);
+       }
+        return solve(items,budget,0,cop,visit,dp,false);
     }
 }
