@@ -10,7 +10,13 @@ class Solution {
             return 0;
         }
 
-        int state = bought ? 1 : 0;
+     int state;
+
+if (bought == true) {
+    state = 1;
+} else {
+    state = 0;
+}
 
         if (dp[i][state][b] != -1) {
             return dp[i][state][b];
