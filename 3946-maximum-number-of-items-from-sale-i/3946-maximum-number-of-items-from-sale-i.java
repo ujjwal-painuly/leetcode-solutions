@@ -24,12 +24,14 @@ class Solution {
            if(nums[i][1]<=b){
             if(!visit[i]){
                 visit[i]=true;
-            take=cop[i]+1+solve(nums,b-nums[i][1],i,cop,visit,dp,true);
+                flag=true;
+            take=cop[i]+1+solve(nums,b-nums[i][1],i,cop,visit,dp,flag);
                visit[i]=false;
+               flag=false;
             }
            
               else{
-                   take=1+solve(nums,b-nums[i][1],i,cop,visit,dp,true); 
+                   take=1+solve(nums,b-nums[i][1],i,cop,visit,dp,flag); 
             }
             
            }
