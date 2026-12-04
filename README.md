@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0664-strange-printer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0664-strange-printer) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
 | [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
@@ -311,15 +312,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 | [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
 | ------- |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 | [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 ## Hash Function
 |  |
 | ------- |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 | [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+## Trie
+|  |
+| ------- |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+## Suffix Automaton
+|  |
+| ------- |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+## Suffix Tree
+|  |
+| ------- |
+| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 <!---LeetCode Topics End-->
 
 ---
