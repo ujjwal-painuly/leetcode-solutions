@@ -1,17 +1,28 @@
+
+import java.util.*;
+
 class Solution {
     public int distinctEchoSubstrings(String text) {
+
         int n = text.length();
         HashSet<String> set = new HashSet<>();
 
         for (int length = 1; length <= n / 2; length++) {
 
-            for (int i = 0; i  <= n-2*length; i++) {
+            for (int i = 0; i  <= n- 2 * length; i++) {
 
-                String first = text.substring(i, i + length);
-                String second = text.substring(i + length, i + 2 * length);
+                boolean flag = true;
 
-                if (first.equals(second)) {
-                    set.add(first + first);
+                for (int k = 0; k < length; k++) {
+
+                    if (text.charAt(i + k) != text.charAt(i + length + k)) {
+                        flag = false;
+                        break;
+                    }
+                }
+
+                if (flag) {
+                    set.add(text.substring(i, i + 2 * length));
                 }
             }
         }
