@@ -1,5 +1,4 @@
 class Solution {
-
     public int distinctEchoSubstrings(String text) {
         int n = text.length();
         HashSet<String> set = new HashSet<>();
