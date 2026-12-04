@@ -11,7 +11,7 @@ class Solution {
                 String second = text.substring(i + length, i + 2 * length);
 
                 if (first.equals(second)) {
-                    set.add(first + first);
+                    set.add(first + second);
                 }
             }
         }
