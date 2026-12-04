@@ -6,8 +6,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
-| [0039-combination-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0039-combination-sum) |
-| [0078-subsets](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0078-subsets) |
+| [0039-combination-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0039-combination-sum) |
+| [0078-subsets](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0078-subsets) |
 | [0239-sliding-window-maximum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0239-sliding-window-maximum) |
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -17,11 +17,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
-| [1357-apply-discount-every-n-orders](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1357-apply-discount-every-n-orders](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests) |
@@ -43,8 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii) |
-| [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
-| [3946-maximum-number-of-items-from-sale-i](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,7 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3693-climbing-stairs-ii) |
-| [3946-maximum-number-of-items-from-sale-i](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i) |
 ## Matrix
 |  |
 | ------- |
@@ -90,7 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
@@ -108,16 +108,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3789-minimum-cost-to-acquire-required-items) |
-| [3946-maximum-number-of-items-from-sale-i](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
-| [1357-apply-discount-every-n-orders](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1357-apply-discount-every-n-orders](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1695-maximum-erasure-value](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1695-maximum-erasure-value) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -126,14 +126,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
-| [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+| [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
-| [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+| [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Tree
 |  |
 | ------- |
@@ -143,8 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0814-binary-tree-pruning](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0814-binary-tree-pruning) |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -161,8 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0443-string-compression) |
 | [0664-strange-printer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0664-strange-printer) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
@@ -170,7 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
-| [3884-first-matching-character-from-both-ends](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
@@ -223,15 +223,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
 | ------- |
-| [1202-smallest-string-with-swaps](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
-| [2076-process-restricted-friend-requests](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
+| [2076-process-restricted-friend-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2076-process-restricted-friend-requests) |
 ## Simulation
 |  |
 | ------- |
@@ -247,7 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0443-string-compression](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0443-string-compression) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
-| [3884-first-matching-character-from-both-ends](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -282,7 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
-| [1357-apply-discount-every-n-orders](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1357-apply-discount-every-n-orders](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
@@ -290,52 +290,52 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
-| [2076-process-restricted-friend-requests](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [2076-process-restricted-friend-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2076-process-restricted-friend-requests) |
 ## Backtracking
 |  |
 | ------- |
-| [0039-combination-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0039-combination-sum) |
-| [0078-subsets](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0078-subsets) |
+| [0039-combination-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0039-combination-sum) |
+| [0078-subsets](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0078-subsets) |
 ## Bit Manipulation
 |  |
 | ------- |
-| [0078-subsets](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0078-subsets) |
+| [0078-subsets](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0078-subsets) |
 ## Topological Sort
 |  |
 | ------- |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 ## Rolling Hash
 |  |
 | ------- |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
-| [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
+| [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
 | ------- |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
-| [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
+| [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Hash Function
 |  |
 | ------- |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
-| [3934-smallest-unique-subarray](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
+| [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Trie
 |  |
 | ------- |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
 ## Suffix Automaton
 |  |
 | ------- |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
 ## Suffix Tree
 |  |
 | ------- |
-| [1316-distinct-echo-substrings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
 <!---LeetCode Topics End-->
 
 ---
