@@ -1,3 +1,4 @@
+
 import java.util.*;
 
 class Solution {
@@ -28,13 +29,13 @@ class Solution {
                     nums[i] = nums[n - 1];
                     nums[n - 1] = temp;
                 } else if (nums[0] < nums[i]) {
-                    // nums[i..n-1] sab same hain, pehla element bahar bhejo
                     int temp = nums[0];
                     nums[0] = nums[n - 1];
                     nums[n - 1] = temp;
                 } else {
                     return new int[]{};
                 }
+
                 break;
             }
         }
