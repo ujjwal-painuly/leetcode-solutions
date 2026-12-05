@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
 | [1323-maximum-69-number](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -343,6 +346,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
 
 ---
