@@ -36,7 +36,7 @@ class Solution {
                     return new int[]{};
                 }
 
-                break;
+               // break;
             }
         }
 
