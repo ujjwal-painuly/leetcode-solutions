@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
+| [0133-clone-graph](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0814-binary-tree-pruning](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0814-binary-tree-pruning) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2076-process-restricted-friend-requests) |
 ## Backtracking
