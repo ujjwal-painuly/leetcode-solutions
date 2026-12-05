@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0039-combination-sum) |
 | [0078-subsets](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0078-subsets) |
 | [0239-sliding-window-maximum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0239-sliding-window-maximum) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0015-3sum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0015-3sum) |
 | [0443-string-compression](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0443-string-compression) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
