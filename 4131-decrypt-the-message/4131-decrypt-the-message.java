@@ -1,4 +1,4 @@
-class Solution {
+     class Solution {
     public String decryptMessage(String s) {
         String talvenorix = s;
 
