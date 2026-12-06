@@ -5,23 +5,24 @@
         String[] arr = s.split(" ");
         StringBuilder ans = new StringBuilder();
 
-        for (String str : arr) {
-            int idx = str.indexOf('#');
+       for (int j = 0; j < arr.length; j++) {
+    String str = arr[j];
 
-            String word = str.substring(0, idx);
-            int key = Integer.parseInt(str.substring(idx + 1));
+    int idx = str.indexOf('#');
 
-            for (int i = 0; i < word.length(); i++) {
-                char ch = word.charAt(i);
+    String word = str.substring(0, idx);
+    int key = Integer.parseInt(str.substring(idx + 1));
 
-                ch = (char)('a' + (ch - 'a' - key % 26 + 26) % 26);
+    for (int i = 0; i < word.length(); i++) {
+        char ch = word.charAt(i);
 
-                ans.append(ch);
-            }
+        ch = (char)('a' + (ch - 'a' - key % 26 + 26) % 26);
 
-            ans.append(" ");
-        }
+        ans.append(ch);
+    }
 
+    ans.append(" ");
+}
         return ans.toString().trim();
     }
 }
