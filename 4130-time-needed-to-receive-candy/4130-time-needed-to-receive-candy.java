@@ -1,38 +1,45 @@
-
 class Solution {
     public int candyDistribution(int numAdults, int numChildren) {
-        
-        int adults = numAdults;
-        int children = numChildren + 1; // Bob ko bhi include kiya
-        
+        numChildren++;
         int time = 0;
-        
+
         while (true) {
-            
-            // Initially 4 candies adults ko aur 8 children ko
-            int adultCandy = Math.min(adults, 4);
-            int childCandy = Math.min(children, 8);
-            
-            // Unused candies transfer karenge
-            int remaining = 12 - adultCandy - childCandy;
-            
-            // Adults ko extra candies
-            int extraAdults = Math.min(adults - adultCandy, remaining);
-            adultCandy += extraAdults;
-            remaining -= extraAdults;
-            
-            // Children ko remaining candies
-            int extraChildren = Math.min(children - childCandy, remaining);
-            childCandy += extraChildren;
-            
-            // Bob ko candy mil gayi?
-            if (childCandy == children) {
+            int c = 12;
+
+            if (4 <= numAdults) {
+                numAdults -= 4;
+                c -= 4;
+            } else {
+                c -= numAdults;
+                numAdults = 0;
+            }
+
+            if (8 <= numChildren) {
+                numChildren -= 8;
+                c -= 8;
+            } else {
+                c -= numChildren;
+                numChildren = 0;
+            }
+
+            if (numChildren == 0) {
                 return time;
             }
-            
-            adults -= adultCandy;
-            children -= childCandy;
-            
+
+            if (c > 0) {
+                int extra = Math.min(c, numAdults);
+                numAdults -= extra;
+                c -= extra;
+            }
+
+            if (c > 0) {
+                numChildren -= Math.min(c, numChildren);
+            }
+
+            if (numChildren == 0) {
+                return time;
+            }
+
             time += 5;
         }
     }
