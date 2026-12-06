@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent) |
 | [1695-maximum-erasure-value](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1695-maximum-erasure-value) |
 | [1882-process-tasks-using-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1882-process-tasks-using-servers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Backtracking
 |  |
 | ------- |
@@ -369,6 +372,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
 
 ---
