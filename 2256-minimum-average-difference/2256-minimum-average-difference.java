@@ -21,10 +21,10 @@ class Solution {
                 right=0;
              }
           else   if(i!=0 && n-1-i>0){
-           right=(prefix[n-1]-prefix[i])/(n-i-1);
+           right=(prefix[n-1]-prefix[i])/(n-1-i);
              }else{
                 if(n>1 && n-1-i>0){
-                 right=(prefix[n-1]-prefix[i])/(n-i-1);  
+                 right=(prefix[n-1]-prefix[i])/(n-1-i);  
                 }else{
                     return 0;
                 }
