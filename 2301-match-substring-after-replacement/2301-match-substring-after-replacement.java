@@ -23,7 +23,7 @@ class Solution {
           // sliding window
           int i=0;
           int j=0;
-          while(j<n &&  i+sub.length()<=n){
+          while(j<n && j<n-sub.length()+1){
              
           while(j<i+sub.length() &&  ( s.charAt(j)==sub.charAt(j-i) 
           ||   ujjwal.containsKey(sub.charAt(j-i)) && ujjwal.get(sub.charAt(j-i)).contains(s.charAt(j)))) {
