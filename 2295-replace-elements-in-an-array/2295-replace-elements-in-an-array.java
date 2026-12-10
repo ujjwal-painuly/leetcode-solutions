@@ -13,16 +13,13 @@ class Solution {
               int a=op[i][0];
               int b=op[i][1];
               if(map.containsKey(a)){
-            //    if(map.get(a)>0  &&  map.get(a)<nums.length){
+          
                  nums[map.get(a)]=b;
-             //   }
+           
              
-             
-                 if(!map.containsKey(b)){
-                    map.put(b,map.get(a));
-                 }else{
+               
                       map.put(b,map.get(a));
-                 }
+               
               }
 
         }
