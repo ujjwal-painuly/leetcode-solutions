@@ -41,6 +41,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1882-process-tasks-using-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -141,6 +142,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1357-apply-discount-every-n-orders](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1695-maximum-erasure-value](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1695-maximum-erasure-value) |
+| [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -273,6 +275,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
