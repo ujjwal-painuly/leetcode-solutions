@@ -203,6 +203,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -289,6 +290,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0443-string-compression](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0443-string-compression) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
