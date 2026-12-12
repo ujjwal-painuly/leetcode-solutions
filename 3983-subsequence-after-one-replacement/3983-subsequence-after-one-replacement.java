@@ -1,51 +1,52 @@
-
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
 
         int n = s.length();
         int m = t.length();
 
-        if (n > m) return false;
+        int[] pref = new int[n];
+        int[] suff = new int[n];
 
-        int[] pref = new int[n + 1];
-        int[] suff = new int[n + 1];
-
-        // Prefix: earliest position after matching first i chars
-        pref[0] = 0;
+        // Step 1: Calculate prefix positions
         int j = 0;
 
-        for (int i = 1; i <= n; i++) {
-            while (j < m && s.charAt(i - 1) != t.charAt(j)) {
+        for (int i = 0; i < n; i++) {
+
+            while (j < m && t.charAt(j) != s.charAt(i)) {
                 j++;
             }
 
-            if (j == m) {
-                pref[i] = m + 1;
-            } else {
-                pref[i] = j+1;
+            pref[i] = j;
+
+            if (j < m) {
+                j++;
             }
-            j++;
         }
 
-        // Suffix: latest position where suffix starting at i can match
-        suff[n] = m;
+        // Step 2: Calculate suffix positions
         j = m - 1;
 
         for (int i = n - 1; i >= 0; i--) {
-            while (j >= 0 && s.charAt(i) != t.charAt(j)) {
+
+            while (j >= 0 && t.charAt(j) != s.charAt(i)) {
                 j--;
             }
 
-            if (j < 0) {
-                suff[i] = -1;
-            } else {
-                suff[i] = j--;
+            suff[i] = j;
+
+            if (j >= 0) {
+                j--;
             }
         }
 
-        // Try every possible replacement index
+        // Step 3: Try every possible replacement index
         for (int i = 0; i < n; i++) {
-            if (pref[i] < suff[i + 1]) {
+
+            int left = (i == 0) ? -1 : pref[i - 1];
+
+            int right = (i == n - 1) ? m : suff[i + 1];
+
+            if (right - left >= 2) {
                 return true;
             }
         }
