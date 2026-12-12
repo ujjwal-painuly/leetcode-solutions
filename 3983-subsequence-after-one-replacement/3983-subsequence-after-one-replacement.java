@@ -1,52 +1,33 @@
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-
         int n = s.length();
         int m = t.length();
 
-        int[] pref = new int[n];
-        int[] suff = new int[n];
+        int[] left = new int[n];
+        int[] right = new int[n];
 
-        // Step 1: Calculate prefix positions
+        // left[i] = s[0..i-1] match hone ke baad pehla khaali index
         int j = 0;
-
         for (int i = 0; i < n; i++) {
-
+            left[i] = j;
             while (j < m && t.charAt(j) != s.charAt(i)) {
                 j++;
             }
-
-            pref[i] = j;
-
-            if (j < m) {
-                j++;
-            }
+            j++;   // fail hua to j > m ho jaata hai, aage ke sab left[] bade rahenge
         }
 
-        // Step 2: Calculate suffix positions
+        // right[i] = s[i+1..] match hone ke baad aakhri khaali index
         j = m - 1;
-
         for (int i = n - 1; i >= 0; i--) {
-
+            right[i] = j;
             while (j >= 0 && t.charAt(j) != s.charAt(i)) {
                 j--;
             }
-
-            suff[i] = j;
-
-            if (j >= 0) {
-                j--;
-            }
+            j--;   // fail hua to j < 0 ho jaata hai, aage ke sab right[] negative rahenge
         }
 
-        // Step 3: Try every possible replacement index
         for (int i = 0; i < n; i++) {
-
-            int left = (i == 0) ? -1 : pref[i - 1];
-
-            int right = (i == n - 1) ? m : suff[i + 1];
-
-            if (right - left >= 2) {
+            if (left[i] <= right[i]) {
                 return true;
             }
         }
