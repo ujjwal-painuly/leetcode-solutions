@@ -9,7 +9,7 @@ class Solution {
       for(int i=0;i<n;i++){
      long x = Math.abs((long) nums[i]);
          if(firstabs<=x){
-            visit[i]=true;
+           
              second=first;
               secondabs=firstabs;
             first=nums[i];
@@ -20,7 +20,7 @@ class Solution {
          }
          
        else  if(x>=secondabs  ){
-           // visit[i]=true;
+          
              second=nums[i];
              secondabs=x;
 
