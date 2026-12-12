@@ -1,33 +1,51 @@
+
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
+
         int n = s.length();
         int m = t.length();
 
-        int[] left = new int[n];
-        int[] right = new int[n];
+        if (n > m) return false;
 
-        // left[i] = s[0..i-1] match hone ke baad pehla khaali index
+        int[] pref = new int[n + 1];
+        int[] suff = new int[n + 1];
+
+        // Prefix: earliest position after matching first i chars
+        pref[0] = 0;
         int j = 0;
-        for (int i = 0; i < n; i++) {
-            left[i] = j;
-            while (j < m && t.charAt(j) != s.charAt(i)) {
+
+        for (int i = 1; i <= n; i++) {
+            while (j < m && s.charAt(i - 1) != t.charAt(j)) {
                 j++;
             }
-            j++;   // fail hua to j > m ho jaata hai, aage ke sab left[] bade rahenge
+
+            if (j == m) {
+                pref[i] = m + 1;
+            } else {
+                pref[i] = j+1;
+            }
+            j++;
         }
 
-        // right[i] = s[i+1..] match hone ke baad aakhri khaali index
+        // Suffix: latest position where suffix starting at i can match
+        suff[n] = m;
         j = m - 1;
+
         for (int i = n - 1; i >= 0; i--) {
-            right[i] = j;
-            while (j >= 0 && t.charAt(j) != s.charAt(i)) {
+            while (j >= 0 && s.charAt(i) != t.charAt(j)) {
                 j--;
             }
-            j--;   // fail hua to j < 0 ho jaata hai, aage ke sab right[] negative rahenge
+
+            if (j < 0) {
+                suff[i] = -1;
+            } else {
+                suff[i] = j--;
+            }
         }
 
+        // Try every possible replacement index
         for (int i = 0; i < n; i++) {
-            if (left[i] <= right[i]) {
+            if (pref[i] < suff[i + 1]) {
                 return true;
             }
         }
