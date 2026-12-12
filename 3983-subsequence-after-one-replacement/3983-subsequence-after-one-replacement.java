@@ -22,8 +22,9 @@ class Solution {
             if (j == m) {
                 pref[i] = m + 1;
             } else {
-                pref[i] = ++j;
+                pref[i] = j+1;
             }
+            j++;
         }
 
         // Suffix: latest position where suffix starting at i can match
