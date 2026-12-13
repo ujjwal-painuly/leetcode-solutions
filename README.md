@@ -1,5 +1,14 @@
 # LeetCode Solutions — Java
 
+## 🏆 LeetCode Annual Badge 2026
+
+Proud to earn the **LeetCode Annual Badge 2026** for solving problems on **300+ days in 2026**.
+
+<p align="center">
+  <img src="https://assets.leetcode.com/static_assets/others/2026.gif" alt="LeetCode Annual Badge 2026" width="220" />
+</p>
+
+
 A maintained collection of Java solutions for algorithmic problems and technical-interview practice. Problems are organised by topic and named with their LeetCode ID for easy lookup.
 
 - **LeetCode profile:** [code_with_ujjwal26](https://leetcode.com/u/code_with_ujjwal26/)
