@@ -101,6 +101,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0866-prime-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
@@ -399,6 +400,7 @@ This repository is a record of learning and problem-solving practice. Review the
 ## Number Theory
 |  |
 | ------- |
+| [0866-prime-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -432,6 +434,10 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+## Primality Test
+|  |
+| ------- |
+| [0866-prime-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0866-prime-palindrome) |
 <!---LeetCode Topics End-->
 
 ---
