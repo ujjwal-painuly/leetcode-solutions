@@ -1,5 +1,5 @@
 class Solution {
-    boolean isprime(int diff,int n){
+    boolean prime(int diff){
         if(diff<=1){
             return false;
         }
@@ -11,20 +11,22 @@ class Solution {
         return true;
     }
     public int longestGoodSubsequence(int[] nums) {
-        int n=nums.length;
-        int length=1;
+       int n=nums.length;
+       int length=0;
         for(int i=0;i<n;i++){
-            int count=1;
-            int z=i;
+            int ans=1;
             for(int j=i+1;j<n;j++){
-                int diff=j-z;
-                if(isprime(diff,n)){
-                    count++;
-                    z=j;
-                }
+                int diff=j-i;
+               if(prime(diff)){
+               ans++;
+               i=j;
+               
+               }
+              
             }
-            length=Math.max(count,length);
+              length=Math.max(length,ans);
+           
         }
-        return length;
+          return length;
     }
 }
