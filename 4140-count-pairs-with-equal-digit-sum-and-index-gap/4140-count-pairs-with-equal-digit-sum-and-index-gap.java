@@ -13,8 +13,9 @@ class Solution {
         Map<Integer, Integer> map = new HashMap<>();
         long ans = 0;
 
-        for (int i = d; i < n; i++) {
-            int z = helper(nums[i - d]);
+        for (int i = 0; i + d < n; i++) {
+
+            int z = helper(nums[i]);
 
             if (map.containsKey(z)) {
                 map.put(z, map.get(z) + 1);
@@ -22,7 +23,7 @@ class Solution {
                 map.put(z, 1);
             }
 
-            int curr = helper(nums[i]);
+            int curr = helper(nums[i + d]);
 
             if (map.containsKey(curr)) {
                 ans += map.get(curr);
