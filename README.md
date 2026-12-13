@@ -32,6 +32,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0624-maximum-distance-in-arrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0624-maximum-distance-in-arrays) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -102,6 +103,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0866-prime-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
@@ -150,6 +152,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
 | [0133-clone-graph](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0133-clone-graph) |
+| [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
@@ -235,6 +238,7 @@ This repository is a record of learning and problem-solving practice. Review the
 ## Prefix Sum
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -441,6 +445,10 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [0866-prime-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0866-prime-palindrome) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
 
 ---
