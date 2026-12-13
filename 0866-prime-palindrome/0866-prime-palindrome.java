@@ -10,9 +10,11 @@ class Solution {
 
             String s = String.valueOf(i);
 
-            String rev = new StringBuilder(
-                s.substring(0, s.length() - 1)
-            ).reverse().toString();
+            String rev = "";
+
+            for (int j = s.length() - 2; j >= 0; j--) {
+                rev = rev + s.charAt(j);
+            }
 
             int num = Integer.parseInt(s + rev);
 
