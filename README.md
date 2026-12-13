@@ -34,6 +34,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0624-maximum-distance-in-arrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0624-maximum-distance-in-arrays) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
@@ -150,6 +151,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
 | [0133-clone-graph](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0133-clone-graph) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
@@ -235,6 +237,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
