@@ -15,11 +15,12 @@ class Solution {
        int length=0;
         for(int i=0;i<n;i++){
             int ans=1;
+            int newi=i;
             for(int j=i+1;j<n;j++){
-                int diff=j-i;
+                int diff=j-newi;
                if(prime(diff)){
                ans++;
-               i=j;
+               newi=j;
                
                }
               
