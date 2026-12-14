@@ -51,6 +51,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1882-process-tasks-using-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2256-minimum-average-difference](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -84,6 +85,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -112,6 +114,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [3360-stone-removal-game](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -266,6 +269,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1695-maximum-erasure-value](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1695-maximum-erasure-value) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2747-count-zero-request-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2747-count-zero-request-servers) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray) |
@@ -310,6 +314,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0015-3sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0015-3sum) |
 | [0443-string-compression](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0443-string-compression) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
