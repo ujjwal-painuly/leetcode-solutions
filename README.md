@@ -144,6 +144,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
 | [0624-maximum-distance-in-arrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0624-maximum-distance-in-arrays) |
 | [1323-maximum-69-number](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1323-maximum-69-number) |
+| [1328-break-a-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -217,6 +218,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1316-distinct-echo-substrings](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1316-distinct-echo-substrings) |
+| [1328-break-a-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
