@@ -56,6 +56,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2256-minimum-average-difference](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
@@ -118,6 +119,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3360-stone-removal-game](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
