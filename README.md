@@ -27,6 +27,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0015-3sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0015-3sum) |
 | [0039-combination-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0039-combination-sum) |
 | [0078-subsets](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0078-subsets) |
+| [0221-maximal-square](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0239-sliding-window-maximum) |
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -78,6 +79,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0010-regular-expression-matching](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0044-wildcard-matching) |
+| [0221-maximal-square](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0629-k-inverse-pairs-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0629-k-inverse-pairs-array) |
 | [0664-strange-printer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0664-strange-printer) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
@@ -95,6 +97,7 @@ This repository is a record of learning and problem-solving practice. Review the
 ## Matrix
 |  |
 | ------- |
+| [0221-maximal-square](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3665-twisted-mirror-path-count) |
