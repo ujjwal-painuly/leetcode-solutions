@@ -39,7 +39,7 @@ class Solution {
                 
                // cheak up
         if(i-1>=0 &&  nums[i-1][j]==1  && !visit[i-1][j]){
-            dfs(nums,i,j,visit,ans,i-1,j,k);
+            dfs(nums,startI,startJ,visit,ans,i-1,j,k);
         }
         //cheak down
         if(i+1<n  && nums[i+1][j]==1 &&  !visit[i+1][j]){
