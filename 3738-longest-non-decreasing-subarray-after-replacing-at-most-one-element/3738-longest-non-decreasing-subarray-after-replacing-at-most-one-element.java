@@ -2,30 +2,32 @@ class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
 
-        int cur = 1;
-        int prev = 0;
+        int curLen = 1;
+        int prevLen = 0;
         int ans = 1;
-        boolean join = false;
+        boolean merge = false;
 
         for (int i = 1; i < n; i++) {
 
             if (nums[i - 1] <= nums[i]) {
-                cur++;
-                // break wala element replace karke jodna: nums[k-1] <= nums[k+1]
-                if (cur == 2 && prev > 0 && nums[i - 2] <= nums[i]) {
-                    join = true;
-                }
+                curLen++;
             } else {
-                prev = cur;
-                cur = 1;
-                // nums[k-1] replace karke jodna: nums[k-2] <= nums[k]
-                join = (prev == 1 || nums[i - 2] <= nums[i]);
+                // break aaya: nums[i-1] > nums[i]
+                prevLen = curLen;
+                curLen = 1;
+
+                // Explore merging
+                boolean changeLeft = (i < 2) || nums[i - 2] <= nums[i];             // nums[i-1] replace
+                boolean changeCurr = (i + 1 < n) && nums[i - 1] <= nums[i + 1];     // nums[i] replace
+
+                merge = changeLeft || changeCurr;
             }
 
-            ans = Math.max(ans, Math.min(n, cur + 1));
-            ans = Math.max(ans, Math.min(n, prev + 1));
-            if (join) {
-                ans = Math.max(ans, prev + cur);
+            // merge nahi hua to bhi ek element badal ke +1 mil jata hai
+            ans = Math.max(ans, Math.min(n, Math.max(prevLen, curLen) + 1));
+
+            if (merge) {
+                ans = Math.max(ans, prevLen + curLen);
             }
         }
 
