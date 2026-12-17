@@ -1,36 +1,37 @@
 class Solution {
     public int longestSubarray(int[] nums) {
-        int n = nums.length;
+        int n=nums.length;
+        int j=0;
+        int i=0;
+        int length=1;
+        int prevlength=0;
+        int ans=0;
+        while(i<n){
+         j=i;
+        while(j+1<n  &&  nums[j]<=nums[j+1]){
+            j++;
 
-        int curLen = 1;
-        int prevLen = 0;
-        int ans = 1;
-        boolean merge = false;
 
-        for (int i = 1; i < n; i++) {
-
-            if (nums[i - 1] <= nums[i]) {
-                curLen++;
-            } else {
-                // break aaya: nums[i-1] > nums[i]
-                prevLen = curLen;
-                curLen = 1;
-
-                // Explore merging
-                boolean changeLeft = (i < 2) || nums[i - 2] <= nums[i];             // nums[i-1] replace
-                boolean changeCurr = (i + 1 < n) && nums[i - 1] <= nums[i + 1];     // nums[i] replace
-
-                merge = changeLeft || changeCurr;
-            }
-
-            // merge nahi hua to bhi ek element badal ke +1 mil jata hai
-            ans = Math.max(ans, Math.min(n, Math.max(prevLen, curLen) + 1));
-
-            if (merge) {
-                ans = Math.max(ans, prevLen + curLen);
-            }
         }
+            length=j-i+1;
+    
+        ans=Math.max(ans,Math.min(n,length+1));
+        
+        
 
+     
+            if (prevlength > 0) {
+                boolean first = (i < 2) || nums[i - 2] <= nums[i];
+                boolean second = (i + 1 >= n) || nums[i - 1] <= nums[i + 1];
+                if (first || second) {
+                    ans = Math.max(ans, prevlength + length);
+                }
+            }
+           prevlength=length;
+           i=j+1;
+         
+          
+        }
         return ans;
     }
 }
