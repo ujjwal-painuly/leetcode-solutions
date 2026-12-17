@@ -7,7 +7,7 @@ class Solution {
             return 0;
         }
         if(dp2[i][j]!=-1){
-            return dp2[i][j];
+            return dp2[i][j]+1;
         }
           int down=0;
           int downleft=0;
@@ -20,7 +20,7 @@ class Solution {
         return   dp2[i][j]= 0;
        }
       int height=1+Math.min(down,Math.min(downleft,downright));
-      dp2[i][j]=height;
+      dp2[i][j]=height-1;
      
       return height;
     }
@@ -32,7 +32,7 @@ class Solution {
             return 0;
         }
           if(dp[i][j]!=-1){
-            return dp[i][j];
+            return dp[i][j]+1;
         }
           int down=0;
           int downleft=0;
@@ -45,7 +45,7 @@ class Solution {
         return 0;
        }
       int height=1+Math.min(down,Math.min(downleft,downright));
-      dp[i][j]=height;
+      dp[i][j]=height-1;
      
       return height;
 
@@ -66,8 +66,10 @@ class Solution {
      for(int i=0;i<n;i++){
         for(int j=0;j<m;j++){
             if(grid[i][j]==1){
-         downans+=solve(grid,i,j,dp)-1;
-         upans+=solve2(grid,i,j,dp2)-1;
+                solve(grid,i,j,dp);
+                solve2(grid,i,j,dp2);
+        downans += dp[i][j];
+         upans += dp2[i][j];
             }
         }
      }
