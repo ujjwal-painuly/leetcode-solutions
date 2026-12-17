@@ -66,10 +66,9 @@ class Solution {
      for(int i=0;i<n;i++){
         for(int j=0;j<m;j++){
             if(grid[i][j]==1){
-                solve(grid,i,j,dp);
-                solve2(grid,i,j,dp2);
-        downans += dp[i][j];
-         upans += dp2[i][j];
+              
+      downans+=   solve(grid,i,j,dp)-1;
+       upans+=     solve2(grid,i,j,dp2)-1;
             }
         }
      }
