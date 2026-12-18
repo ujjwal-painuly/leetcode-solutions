@@ -1,7 +1,7 @@
 import java.util.*;
 
 class Solution {
-    int left(int[] nums,int i,int d,int[][] dp){
+    int left(int[] nums,int i,double d,int[][] dp){
         if(i<0){
             return 0;
         }
@@ -20,7 +20,7 @@ class Solution {
         return ans;
     }
 
-    int right(int[] nums,int i,int d,int[][] dp){
+    int right(int[] nums,int i,double d,int[][] dp){
         if(i<0){
             return 0;
         }
@@ -49,21 +49,18 @@ class Solution {
 
         for(int i=0;i<n;i++){
             if(i>=2){
-                int d=nums[i-1]-nums[i-2];
+                double d=nums[i-1]-nums[i-2];
                 ans=Math.max(ans,left(nums,i-1,d,dp)+1);
             }
             if(i+2<n){
-                int d=nums[i+2]-nums[i+1];
+                double d=nums[i+2]-nums[i+1];
                 ans=Math.max(ans,right(nums,i+1,d,dp)+1);
             }
             if(i>=1 && i+1<n){
-                int diff=nums[i+1]-nums[i-1];
-                if(diff%2==0){
-                    int d=diff/2;
-                    int l=left(nums,i-1,d,dp);
-                    int r=right(nums,i+1,d,dp);
-                    ans=Math.max(ans,l+1+r);
-                }
+                double d=((double)nums[i+1]-nums[i-1])/2.0;
+                int l=left(nums,i-1,d,dp);
+                int r=right(nums,i+1,d,dp);
+                ans=Math.max(ans,l+1+r);
             }
         }
         return ans;
