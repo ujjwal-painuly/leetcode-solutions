@@ -1,29 +1,22 @@
 import java.util.*;
 
 class Solution {
-    // L(i): i pe khatam hone wali run, diff = nums[i]-nums[i-1]
-    int left(int[] nums, int i, int[] dp) {
-        if (i == 0) return 1;
-        if (i == 1) return 2;
+    // i pe khatam hone wali run, diff = d
+    int left(int[] nums, int i, long d, int[] dp) {
+        if (i < 1) return 1;
+        // d match nahi karta toh run yahin ruk gayi, cache mat chhuo
+        if ((long) nums[i] - nums[i - 1] != d) return 1;
+        // yahan d == nums[i]-nums[i-1], yaani d ab i se fixed hai, cache safe hai
         if (dp[i] != -1) return dp[i];
-        int ans = 2;
-        if (nums[i] - nums[i-1] == nums[i-1] - nums[i-2]) {
-            ans = 1 + left(nums, i-1, dp);
-        }
-        return dp[i] = ans;
+        return dp[i] = 1 + left(nums, i - 1, d, dp);
     }
 
-    // R(i): i se shuru hone wali run, diff = nums[i+1]-nums[i]
-    int right(int[] nums, int i, int[] dp) {
-        int n = nums.length;
-        if (i == n-1) return 1;
-        if (i == n-2) return 2;
+    // i se shuru hone wali run, diff = d
+    int right(int[] nums, int i, long d, int[] dp) {
+        if (i + 1 >= nums.length) return 1;
+        if ((long) nums[i + 1] - nums[i] != d) return 1;
         if (dp[i] != -1) return dp[i];
-        int ans = 2;
-        if (nums[i+1] - nums[i] == nums[i+2] - nums[i+1]) {
-            ans = 1 + right(nums, i+1, dp);
-        }
-        return dp[i] = ans;
+        return dp[i] = 1 + right(nums, i + 1, d, dp);
     }
 
     public int longestArithmetic(int[] nums) {
@@ -36,23 +29,20 @@ class Solution {
         Arrays.fill(dp2, -1);
 
         for (int i = 0; i < n; i++) {
-            // i ko change karke left run badhao
             if (i >= 2) {
-                ans = Math.max(ans, left(nums, i-1, dp) + 1);
+                long d = (long) nums[i - 1] - nums[i - 2];
+                ans = Math.max(ans, left(nums, i - 1, d, dp) + 1);
             }
-            // i ko change karke right run badhao
             if (i + 2 < n) {
-                ans = Math.max(ans, right(nums, i+1, dp2) + 1);
+                long d = (long) nums[i + 2] - nums[i + 1];
+                ans = Math.max(ans, right(nums, i + 1, d, dp2) + 1);
             }
-            // beech ka i change karke dono run jodo
             if (i >= 1 && i + 1 < n) {
-                long diff = (long) nums[i+1] - nums[i-1];
+                long diff = (long) nums[i + 1] - nums[i - 1];
                 if (diff % 2 == 0) {
                     long d = diff / 2;
-                    int l = 1;
-                    if (i >= 2 && (long) nums[i-1] - nums[i-2] == d) l = left(nums, i-1, dp);
-                    int r = 1;
-                    if (i + 2 < n && (long) nums[i+2] - nums[i+1] == d) r = right(nums, i+1, dp2);
+                    int l = left(nums, i - 1, d, dp);
+                    int r = right(nums, i + 1, d, dp2);
                     ans = Math.max(ans, l + 1 + r);
                 }
             }
