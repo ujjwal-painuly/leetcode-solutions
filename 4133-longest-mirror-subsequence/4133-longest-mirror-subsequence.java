@@ -34,6 +34,6 @@ class Solution {
             }
         }
         int ans = solve(nums, 0, n - 1, 0);
-        return Math.max(1, ans);
+        return ans;
     }
 }
