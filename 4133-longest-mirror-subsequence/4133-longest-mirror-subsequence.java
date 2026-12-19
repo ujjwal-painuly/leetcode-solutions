@@ -4,11 +4,11 @@ class Solution {
     int solve(int[] nums, int left, int right, int diff) {
         if (left > right) {
             if (diff == 0) return 0;
-            return -1000000;
+          return -1000000;
         }
         if (left == right) {
             if (diff == 0) return 1;
-            return -1000000;
+           return -1000000;
         }
         if (memo[left][right][diff + 1000] != Integer.MIN_VALUE) {
             return memo[left][right][diff + 1000];
