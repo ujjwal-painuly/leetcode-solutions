@@ -3,7 +3,7 @@ class Solution {
 
     int solve(int[] nums, int left, int right, int diff) {
         if (left > right) {
-            if (diff == 0) return 0;
+          if (diff == 0) return 0;
           return -1000000;
         }
         if (left == right) {
