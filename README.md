@@ -51,6 +51,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1695-maximum-erasure-value](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1695-maximum-erasure-value) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1882-process-tasks-using-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
@@ -235,6 +236,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string) |
@@ -334,6 +336,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0015-3sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0015-3sum) |
 | [0443-string-compression](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0443-string-compression) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
