@@ -1,42 +1,55 @@
 class Solution {
-    long solve(int i,int prev,int k,int n,int[][] nums,int[][] cost,int[] d,long[][][] dp ){
+    long solve(int[][] e, int[][] t, int[] d, int i, int prev, int k, long[][][] dp) {
+        if (i == e.length) {
+            return 0;
+        }
 
-     if(i==n){
-         return 0;
-     }
-        if(dp[i][prev][k]!=Long.MIN_VALUE){
-            return dp[i][prev][k];
+        if (dp[i][prev + 1][k] != Long.MIN_VALUE) {
+            return dp[i][prev + 1][k];
         }
-        long ans=Long.MIN_VALUE;
-        for(int j=0;j<3;j++){
-            long score=nums[i][j];
-            if(j==prev){
-                score-=(long)d[j]*k;
-                score+=solve(i+1,j,k+1,n,nums,cost,d,dp);
-            }else{
-                score-=cost[prev][j];
-                score+=solve(i+1,j,1,n,nums,cost,d,dp);
+
+        long score = Long.MIN_VALUE;
+
+        for (int j = 0; j < 3; j++) {
+            long p = 0;
+            int newk = k;
+
+            if (prev == -1) {
+                p = t[0][0];
+                newk = 1;
+            } else if (prev == j) {
+                p = d[j] * k;
+                newk = k + 1;
+            } else {
+                p = t[prev][j];
+              newk = 1;
             }
-            ans=Math.max(ans,score);
+
+            long next = e[i][j] - p +
+                    solve(e, t, d, i + 1, j, newk, dp);
+
+            score = Math.max(score, next);
         }
-        return  dp[i][prev][k]=ans;
-        
+
+        return dp[i][prev + 1][k] = score;
     }
-    public long maxScore(int[][] events, int[][] t, int[] decay) {
-        int n=events.length;
-        long[][][] dp=new long[n+1][3][n+2];
-        for(int i=0;i<=n;i++){
-            for(int j=0;j<3;j++){
-                for(int k=0;k<=n+1;k++){
-                    dp[i][j][k]=Long.MIN_VALUE;
-                }
+
+    public long maxScore(int[][] e, int[][] t, int[] d) {
+        long ans = Long.MIN_VALUE;
+        int k = 0;
+
+        int n = e.length;
+
+        long[][][] dp = new long[n][4][n + 1];
+
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < 4; j++) {
+                Arrays.fill(dp[i][j], Long.MIN_VALUE);
             }
         }
-        long ans=Long.MIN_VALUE;
-        for(int i=0;i<3;i++){
-            long score=events[0][i]+solve(1,i,1,n,events,t,decay,dp);
-            ans=Math.max(ans,score);
-        }
-        return ans;
+
+        long z = Math.max(ans, solve(e, t, d, 0, -1, k, dp));
+
+        return z;
     }
 }
