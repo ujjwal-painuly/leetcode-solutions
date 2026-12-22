@@ -150,6 +150,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -165,6 +166,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i) |
@@ -190,6 +192,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -245,6 +248,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -259,6 +263,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
