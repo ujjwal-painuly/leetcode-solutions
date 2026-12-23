@@ -1,26 +1,57 @@
 class Solution {
-    public long minimumCost(int[] nums, int[] cost, int k) {
+   long solve(int[] nums, int[] cost,
+               long[] prefixcost, long[] prefix,
+               int k, int i, long[] dp) {
+
         int n = nums.length;
-        long[] P = new long[n + 1];
-        long[] C = new long[n + 1];
-        for (int i = 0; i < n; i++) {
-            P[i + 1] = P[i] + nums[i];
-            C[i + 1] = C[i] + cost[i];
+
+        if (i == n) return 0;
+
+        if (dp[i] != -1) return dp[i];
+
+        long ans = Long.MAX_VALUE;
+
+        long costBeforeStart = (i > 0) ? prefixcost[i-1] : 0;
+
+        long remainingCostSum = prefixcost[n-1] - costBeforeStart;
+
+        for (int j = i; j < n; j++) {
+
+            long subarrayCostSum = prefixcost[j] - costBeforeStart;
+
+            long currCost = prefix[j] * subarrayCostSum
+                          + (long) k * remainingCostSum;
+
+            long total = currCost +
+                         solve(nums, cost, prefixcost, prefix,
+                               k, j+1, dp);
+
+            ans = Math.min(ans, total);
         }
 
-        long INF = Long.MAX_VALUE / 2;
-        long[] dp = new long[n + 1];
-        java.util.Arrays.fill(dp, INF);
-        dp[0] = 0;
+        return dp[i] = ans;
+    }
+    public long minimumCost(int[] nums, int[] cost, int k) { 
+      int n=nums.length;
+    long[] dp=new long[n];
+ //   for(int i=0;i<n;i++){
+    
+            Arrays.fill(dp,-1);
+       
+ //   }
+      long[] prefixcost=new long[n];
+      long[] prefix=new long[n];
+      prefix[0]=nums[0];
+      for(int i=1;i<nums.length;i++){
+        prefix[i]=prefix[i-1]+nums[i];
+      }
+        prefixcost[0]=cost[0];
+         for(int i=1;i<nums.length;i++){
+        prefixcost[i]=prefixcost[i-1]+cost[i];
+      }
 
-        for (int j = 1; j <= n; j++) {
-            for (int i = 0; i < j; i++) {
-                long cur = dp[i]
-                        + P[j] * (C[j] - C[i])
-                        + (long) k * (C[n] - C[i]);
-                dp[j] = Math.min(dp[j], cur);
-            }
-        }
-        return dp[n];
+
+     return solve(nums,cost,prefixcost,prefix,k,0,dp);
+      
     }
 }
