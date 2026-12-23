@@ -11,7 +11,13 @@ class Solution {
 
         long ans = Long.MAX_VALUE;
 
-        long costBeforeStart = (i > 0) ? prefixcost[i-1] : 0;
+     long costBeforeStart;
+
+if (i > 0) {
+    costBeforeStart = prefixcost[i - 1];
+} else {
+    costBeforeStart = 0;
+}
 
         long remainingCostSum = prefixcost[n-1] - costBeforeStart;
 
