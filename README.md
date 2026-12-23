@@ -31,6 +31,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0239-sliding-window-maximum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0239-sliding-window-maximum) |
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0396-rotate-function](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
@@ -88,6 +89,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0010-regular-expression-matching](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0044-wildcard-matching) |
 | [0221-maximal-square](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0221-maximal-square) |
+| [0396-rotate-function](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0396-rotate-function) |
 | [0629-k-inverse-pairs-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0629-k-inverse-pairs-array) |
 | [0664-strange-printer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0664-strange-printer) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
@@ -119,6 +121,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0007-reverse-integer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
+| [0396-rotate-function](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
