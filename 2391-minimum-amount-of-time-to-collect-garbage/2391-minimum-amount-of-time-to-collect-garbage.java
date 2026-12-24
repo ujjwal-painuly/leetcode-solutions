@@ -1,10 +1,17 @@
 class Solution {
     public int garbageCollection(String[] garbage, int[] travel) {
+        int n = garbage.length;
         int ans = 0;
+
+        int[] prefix = new int[n];
+
+        for (int i = 1; i < n; i++) {
+            prefix[i] = prefix[i - 1] + travel[i - 1];
+        }
 
         int m = 0, p = 0, g = 0;
 
-        for (int i = 0; i < garbage.length; i++) {
+        for (int i = 0; i < n; i++) {
             ans += garbage[i].length();
 
             if (garbage[i].contains("M")) m = i;
@@ -12,14 +19,7 @@ class Solution {
             if (garbage[i].contains("G")) g = i;
         }
 
-        for (int i = 0; i < m; i++)
-            ans += travel[i];
-
-        for (int i = 0; i < p; i++)
-            ans += travel[i];
-
-        for (int i = 0; i < g; i++)
-            ans += travel[i];
+        ans += prefix[m] + prefix[p] + prefix[g];
 
         return ans;
     }
