@@ -121,6 +121,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0007-reverse-integer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0012-integer-to-roman) |
+| [0319-bulb-switcher](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -496,6 +497,10 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 ---
