@@ -36,6 +36,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0624-maximum-distance-in-arrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0624-maximum-distance-in-arrays) |
+| [0907-sum-of-subarray-minimums](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
@@ -93,6 +94,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0629-k-inverse-pairs-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0629-k-inverse-pairs-array) |
 | [0664-strange-printer](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0664-strange-printer) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0903-valid-permutations-for-di-sequence) |
+| [0907-sum-of-subarray-minimums](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
@@ -372,6 +374,7 @@ This repository is a record of learning and problem-solving practice. Review the
 ## Stack
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
@@ -382,6 +385,7 @@ This repository is a record of learning and problem-solving practice. Review the
 ## Monotonic Stack
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Design
