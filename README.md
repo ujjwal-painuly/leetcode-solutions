@@ -53,6 +53,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1695-maximum-erasure-value](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1695-maximum-erasure-value) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1882-process-tasks-using-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1882-process-tasks-using-servers) |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -152,6 +153,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2747-count-zero-request-servers) |
