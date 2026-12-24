@@ -66,6 +66,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2348-number-of-zero-filled-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
+| [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -155,6 +156,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
+| [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2747-count-zero-request-servers) |
@@ -173,6 +175,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
+| [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -321,6 +324,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1882-process-tasks-using-servers) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
+| [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Breadth-First Search
 |  |
