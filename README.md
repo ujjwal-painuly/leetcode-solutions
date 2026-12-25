@@ -81,6 +81,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3665-twisted-mirror-path-count) |
