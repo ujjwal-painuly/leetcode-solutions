@@ -11,9 +11,7 @@ class Solution {
             int start = meetings[i][0];
             int end = meetings[i][1];
 
-            if (start > lastDay + 1) {
-                freeDays += start - lastDay - 1;
-            }
+            freeDays += Math.max(0, start - lastDay - 1);
 
             lastDay = Math.max(lastDay, end);
         }
