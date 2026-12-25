@@ -60,6 +60,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2256-minimum-average-difference](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -145,6 +146,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1513-number-of-substrings-with-only-1s](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3360-stone-removal-game](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -306,6 +308,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -352,6 +355,7 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3360-stone-removal-game) |
@@ -470,6 +474,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0866-prime-palindrome](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Least Common Multiple
 |  |
 | ------- |
