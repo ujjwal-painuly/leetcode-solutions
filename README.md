@@ -41,6 +41,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
@@ -106,6 +107,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0907-sum-of-subarray-minimums](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [0920-number-of-music-playlists](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0920-number-of-music-playlists) |
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -536,6 +538,14 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Triangulation
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
+## Polygons
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 <!---LeetCode Topics End-->
 
 ---
