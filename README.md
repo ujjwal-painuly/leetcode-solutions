@@ -75,6 +75,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3169-count-days-without-meetings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3169-count-days-without-meetings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -165,6 +166,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3169-count-days-without-meetings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3169-count-days-without-meetings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
