@@ -82,6 +82,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [3364-minimum-positive-sum-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
+| [3484-design-spreadsheet](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3484-design-spreadsheet) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3665-twisted-mirror-path-count) |
@@ -128,6 +129,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1992-find-all-groups-of-farmland](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
+| [3484-design-spreadsheet](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3484-design-spreadsheet) |
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3665-twisted-mirror-path-count) |
 ## Math
 |  |
@@ -216,6 +218,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2747-count-zero-request-servers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2747-count-zero-request-servers) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
+| [3484-design-spreadsheet](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3484-design-spreadsheet) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
@@ -275,6 +278,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes) |
+| [3484-design-spreadsheet](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3484-design-spreadsheet) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends) |
@@ -418,6 +422,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders) |
+| [3484-design-spreadsheet](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3484-design-spreadsheet) |
 ## Data Stream
 |  |
 | ------- |
