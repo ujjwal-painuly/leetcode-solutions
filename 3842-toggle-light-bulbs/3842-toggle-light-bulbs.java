@@ -1,7 +1,7 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> nums) {
          List<Integer> ans=new ArrayList<>();
-         Collections.sort(nums);
+       //  Collections.sort(nums);
          int n=nums.size();
          Map<Integer,Integer> map=new HashMap<>();
          for(int i=0;i<n;i++){
