@@ -58,6 +58,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2050-parallel-courses-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -110,6 +111,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
+| [2050-parallel-courses-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -443,6 +445,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0133-clone-graph](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [2050-parallel-courses-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 | [2076-process-restricted-friend-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Backtracking
@@ -458,10 +461,12 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [2050-parallel-courses-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [2050-parallel-courses-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 ## Rolling Hash
 |  |
 | ------- |
