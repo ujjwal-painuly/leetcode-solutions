@@ -27,6 +27,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0015-3sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0015-3sum) |
 | [0039-combination-sum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0039-combination-sum) |
 | [0078-subsets](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0078-subsets) |
+| [0135-candy](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0135-candy) |
 | [0221-maximal-square](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0239-sliding-window-maximum) |
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
@@ -187,6 +188,7 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0044-wildcard-matching) |
+| [0135-candy](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0135-candy) |
 | [0334-increasing-triplet-subsequence](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence) |
 | [0624-maximum-distance-in-arrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0624-maximum-distance-in-arrays) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
