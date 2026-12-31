@@ -451,6 +451,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0133-clone-graph](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [2050-parallel-courses-iii](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 | [2076-process-restricted-friend-requests](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs) |
