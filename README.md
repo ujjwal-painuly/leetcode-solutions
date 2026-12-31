@@ -44,6 +44,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [0978-longest-turbulent-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0992-subarrays-with-k-different-integers) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
+| [1095-find-in-mountain-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 | [1202-smallest-string-with-swaps](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1248-count-number-of-nice-subarrays) |
 | [1267-count-servers-that-communicate](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1267-count-servers-that-communicate) |
@@ -241,6 +242,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1095-find-in-mountain-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
@@ -569,6 +571,14 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
+## Interactive
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
+## Ternary Search
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
 
 ---
