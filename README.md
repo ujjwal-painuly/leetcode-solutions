@@ -73,6 +73,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2301-match-substring-after-replacement](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
 | [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -178,6 +179,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
@@ -200,6 +202,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1481-least-number-of-unique-integers-after-k-removals) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations) |
 | [2551-put-marbles-in-bags](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -246,6 +249,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 ## Tree
@@ -330,6 +334,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 | [2256-minimum-average-difference](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Combinatorics
