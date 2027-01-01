@@ -244,6 +244,7 @@ This repository is a record of learning and problem-solving practice. Review the
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1095-find-in-mountain-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/1201-ugly-number-iii) |
@@ -579,6 +580,7 @@ This repository is a record of learning and problem-solving practice. Review the
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
