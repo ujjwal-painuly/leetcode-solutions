@@ -101,6 +101,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -338,6 +339,7 @@ This repository is a record of learning and problem-solving practice. Review the
 | [2448-minimum-cost-to-make-array-equal](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ujjwal-painuly/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushpainuly1234-ui/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Combinatorics
 |  |
 | ------- |
