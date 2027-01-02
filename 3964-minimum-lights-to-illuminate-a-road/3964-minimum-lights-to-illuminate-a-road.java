@@ -26,7 +26,7 @@ class Solution {
                 int r = Math.min(n - 1, i + 2);
 
                 diff[i]++;
-                diff[r + 1]--;
+                diff[r + 1]=diff[r+1]-1;
                 
                 sum++;
             }
